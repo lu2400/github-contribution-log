@@ -1,15 +1,21 @@
-# Contribution [#]: [Issue Title]
+# Contribution [#]: Support ticket should have a topic and (optional) project/target #6622
 
 **Contribution Number:** [1 / 2 / 3]  
 **Student:** Lu Ighodalo
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Issue:** [[GitHub issue link]  ](https://github.com/graphql-hive/console/issues/6622)
+**Status:** [Phase I] [Complete]
 
 ---
 
 ## Why I Chose This Issue
+I chose issue #6622 "Support ticket should have a topic and (optional) project/target" because it aligns with my frontend web development experience and my goal to improve my full-stack skills. The issue is also labelled "good first issue".
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I'm interested in this because:
+1. I've built dynamic forms and responsive web applications before, so I understand the mechanics of managing UI state.
+2. The codebase area (dashboard support forms) seems well-contained for a first major open-source contribution.
+3. It provides a great opportunity to learn how an enterprise-grade tool like GraphQL Hive passes data from a TypeScript frontend through an API layer.
+
+From reading the issue, I understand the current problem is that user support tickets lack necessary categorization. My contribution will update the UI to include a required topic dropdown and an optional project target field, and ensure that new data payload is successfully transmitted to the backend.
 
 ---
 
